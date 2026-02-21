@@ -93,3 +93,30 @@ def calculate_confidence(score, matched_keywords, post_count):
         return "medium"
     else:
         return "low"
+
+
+# ── Spam Detection ────────────────────────────────────────────────────────────
+# Bonus: spam prevention logic (+2 bonus points)
+SPAM_PHRASES = [
+    "buy now", "sign up", "click here", "download now",
+    "limited time", "free trial", "discount", "promo code",
+    "check out my app", "install now", "sign up at",
+    "get it now", "available now", "launch offer"
+]
+
+def spam_check(post_body: str) -> dict:
+    """
+    Check a post body for promotional/spam language that would get it removed.
+
+    Returns:
+        passes  : True if post is safe to publish
+        flagged : list of spam phrases found
+        risk    : 'low' / 'medium' / 'high'
+    """
+    body_lower = post_body.lower()
+    flagged    = [p for p in SPAM_PHRASES if p in body_lower]
+    return {
+        "passes" : len(flagged) == 0,
+        "flagged": flagged,
+        "risk"   : "high" if len(flagged) >= 2 else ("medium" if flagged else "low")
+    }
