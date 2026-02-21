@@ -1,0 +1,110 @@
+{
+  "product": "TrailMatch",
+  "product_description": "A niche dating app for hikers to find romantic partners who love outdoor adventures.",
+  "recommended_subreddits": [
+    {
+      "rank": 1,
+      "name": "r/nationalparks",
+      "score": 0.2878,
+      "why": [
+        "High semantic similarity between product and subreddit discussions (Kaggle dataset)",
+        "Activity signal from dataset: 43 posts/comments"
+      ],
+      "rule_notes": [
+        "Kaggle dataset does not contain subreddit rules\u2014check rules before real posting",
+        "Avoid spam: prefer question/discussion/resource posts first"
+      ],
+      "best_post_time": "Weekday evenings",
+      "posting_cadence": "1 post/week (start slow)",
+      "confidence": "low"
+    },
+    {
+      "rank": 2,
+      "name": "r/nationalpark",
+      "score": 0.1832,
+      "why": [
+        "High semantic similarity between product and subreddit discussions (Kaggle dataset)",
+        "Activity signal from dataset: 88 posts/comments"
+      ],
+      "rule_notes": [
+        "Kaggle dataset does not contain subreddit rules\u2014check rules before real posting",
+        "Avoid spam: prefer question/discussion/resource posts first"
+      ],
+      "best_post_time": "Weekday evenings",
+      "posting_cadence": "1 post/week (start slow)",
+      "confidence": "low"
+    },
+    {
+      "rank": 3,
+      "name": "r/ottawa",
+      "score": 0.1118,
+      "why": [
+        "High semantic similarity between product and subreddit discussions (Kaggle dataset)",
+        "Activity signal from dataset: 67 posts/comments"
+      ],
+      "rule_notes": [
+        "Kaggle dataset does not contain subreddit rules\u2014check rules before real posting",
+        "Avoid spam: prefer question/discussion/resource posts first"
+      ],
+      "best_post_time": "Weekday evenings",
+      "posting_cadence": "1 post/week (start slow)",
+      "confidence": "low"
+    }
+  ],
+  "post_drafts": [
+    {
+      "subreddit": "r/nationalparks",
+      "post_type": "question_post",
+      "title": "How do you meet people who are into hiking?",
+      "body": "I\u2019m curious how people here meet others who share an interest in hiking.\n\nWhat\u2019s worked best for you (events, communities, apps, friends-of-friends, etc.)?\n\nI\u2019m especially interested in what works for Adults 20\u201335 who hike regularly and want a partner with the same lifestyle.."
+    },
+    {
+      "subreddit": "r/nationalparks",
+      "post_type": "discussion_post",
+      "title": "Does niche-based dating work better than regular dating apps? (hiking)",
+      "body": "I\u2019ve noticed shared interests like hiking can make conversations easier.\nBut niche communities can be small, and mixing hobbies + dating can be tricky.\n\nWhat do you think\u2014does niche dating help, or does it create new issues?"
+    },
+    {
+      "subreddit": "r/nationalparks",
+      "post_type": "resource_share",
+      "title": "A simple checklist for meeting people through hiking communities",
+      "body": "Here\u2019s a quick checklist that helped me meet people through hiking:\n\n1) Prefer recurring meetups over one-time events\n2) Start with shared activities first (low pressure)\n3) Follow-up after events\n4) Keep it respectful + clear\n\nIf it\u2019s useful, I can share a cleaner template.\n(Side note: I\u2019m building TrailMatch, but I\u2019m here mainly to learn what actually works.)"
+    },
+    {
+      "subreddit": "r/nationalpark",
+      "post_type": "question_post",
+      "title": "How do you meet people who are into hiking?",
+      "body": "I\u2019m curious how people here meet others who share an interest in hiking.\n\nWhat\u2019s worked best for you (events, communities, apps, friends-of-friends, etc.)?\n\nI\u2019m especially interested in what works for Adults 20\u201335 who hike regularly and want a partner with the same lifestyle.."
+    },
+    {
+      "subreddit": "r/nationalpark",
+      "post_type": "discussion_post",
+      "title": "Does niche-based dating work better than regular dating apps? (hiking)",
+      "body": "I\u2019ve noticed shared interests like hiking can make conversations easier.\nBut niche communities can be small, and mixing hobbies + dating can be tricky.\n\nWhat do you think\u2014does niche dating help, or does it create new issues?"
+    },
+    {
+      "subreddit": "r/nationalpark",
+      "post_type": "resource_share",
+      "title": "A simple checklist for meeting people through hiking communities",
+      "body": "Here\u2019s a quick checklist that helped me meet people through hiking:\n\n1) Prefer recurring meetups over one-time events\n2) Start with shared activities first (low pressure)\n3) Follow-up after events\n4) Keep it respectful + clear\n\nIf it\u2019s useful, I can share a cleaner template.\n(Side note: I\u2019m building TrailMatch, but I\u2019m here mainly to learn what actually works.)"
+    },
+    {
+      "subreddit": "r/ottawa",
+      "post_type": "question_post",
+      "title": "How do you meet people who are into hiking?",
+      "body": "I\u2019m curious how people here meet others who share an interest in hiking.\n\nWhat\u2019s worked best for you (events, communities, apps, friends-of-friends, etc.)?\n\nI\u2019m especially interested in what works for Adults 20\u201335 who hike regularly and want a partner with the same lifestyle.."
+    },
+    {
+      "subreddit": "r/ottawa",
+      "post_type": "discussion_post",
+      "title": "Does niche-based dating work better than regular dating apps? (hiking)",
+      "body": "I\u2019ve noticed shared interests like hiking can make conversations easier.\nBut niche communities can be small, and mixing hobbies + dating can be tricky.\n\nWhat do you think\u2014does niche dating help, or does it create new issues?"
+    },
+    {
+      "subreddit": "r/ottawa",
+      "post_type": "resource_share",
+      "title": "A simple checklist for meeting people through hiking communities",
+      "body": "Here\u2019s a quick checklist that helped me meet people through hiking:\n\n1) Prefer recurring meetups over one-time events\n2) Start with shared activities first (low pressure)\n3) Follow-up after events\n4) Keep it respectful + clear\n\nIf it\u2019s useful, I can share a cleaner template.\n(Side note: I\u2019m building TrailMatch, but I\u2019m here mainly to learn what actually works.)"
+    }
+  ]
+}
