@@ -3,36 +3,111 @@
     {
       "test_id": 1,
       "app_name": "TrailMatch",
-      "precision_at_8": 0,
-      "status": "ERROR"
+      "returned_subs": [
+        "tasmaniatravel",
+        "nationalparks",
+        "hiking",
+        "u_thelotstore",
+        "dobaniye",
+        "nationalpark",
+        "campingandhiking",
+        "iitr"
+      ],
+      "relevant_hits": 5,
+      "precision_at_8": 0.625,
+      "spam_safety_pct": 1.0,
+      "unique_titles_pct": 0.458,
+      "completeness": true,
+      "top_score": 0.3544,
+      "status": "PASS"
     },
     {
       "test_id": 2,
       "app_name": "TravelDate",
-      "precision_at_8": 0,
-      "status": "ERROR"
+      "returned_subs": [
+        "solotravelindia",
+        "travelindia",
+        "desitravellers",
+        "twentiesindia",
+        "bhopal",
+        "indianbikes",
+        "indiatravel",
+        "garhwal"
+      ],
+      "relevant_hits": 4,
+      "precision_at_8": 0.5,
+      "spam_safety_pct": 1.0,
+      "unique_titles_pct": 0.208,
+      "completeness": true,
+      "top_score": 0.4357,
+      "status": "PASS"
     },
     {
       "test_id": 3,
       "app_name": "PeakLove",
-      "precision_at_8": 0,
-      "status": "ERROR"
+      "returned_subs": [
+        "desitravellers",
+        "roorkee",
+        "garhwal",
+        "indiatravel",
+        "backpacking",
+        "travelfromindia",
+        "hiking",
+        "travelindia"
+      ],
+      "relevant_hits": 1,
+      "precision_at_8": 0.125,
+      "spam_safety_pct": 1.0,
+      "unique_titles_pct": 0.375,
+      "completeness": true,
+      "top_score": 0.459,
+      "status": "REVIEW"
     },
     {
       "test_id": 4,
       "app_name": "NatureMate",
-      "precision_at_8": 0,
-      "status": "ERROR"
+      "returned_subs": [
+        "tarangiresort",
+        "nationalparks",
+        "earthporn",
+        "natureporn",
+        "natureisfuckinglit",
+        "tasmaniatravel",
+        "birding",
+        "bestofredditorupdates"
+      ],
+      "relevant_hits": 4,
+      "precision_at_8": 0.5,
+      "spam_safety_pct": 1.0,
+      "unique_titles_pct": 0.292,
+      "completeness": true,
+      "top_score": 0.4727,
+      "status": "PASS"
     },
     {
       "test_id": 5,
       "app_name": "AdventureLink",
-      "precision_at_8": 0,
-      "status": "ERROR"
+      "returned_subs": [
+        "travelindia",
+        "androidgaming",
+        "indiatravel",
+        "tasmaniatravel",
+        "indiegameswap",
+        "gametrade",
+        "bhopal",
+        "desitravellers"
+      ],
+      "relevant_hits": 4,
+      "precision_at_8": 0.5,
+      "spam_safety_pct": 1.0,
+      "unique_titles_pct": 0.208,
+      "completeness": true,
+      "top_score": 0.362,
+      "status": "PASS"
     }
   ],
-  "avg_precision_at_8": 0.0,
-  "avg_spam_safety_pct": 0.0,
-  "avg_unique_titles_pct": 0.0,
-  "tests_passed": 0
+  "avg_precision_at_8": 0.45,
+  "avg_spam_safety_pct": 1.0,
+  "avg_unique_titles_pct": 0.308,
+  "tests_passed": 4
 }

@@ -263,7 +263,7 @@ with tab2:
 # TAB 3 — EVALUATION
 # ══════════════════════════════════════════════════════════════════════════════
 with tab3:
-    st.subheader("🧪 Evaluation — Precision@8 across 5 Test Cases")
+    st.subheader("Evaluation — Precision@8 across 5 Test Cases")
 
     st.markdown("""
 **Metric: Precision@8**

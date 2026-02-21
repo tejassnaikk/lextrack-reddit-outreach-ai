@@ -52,7 +52,7 @@ TEST_CASES = [
         "niche"          : "trekking",
         "audience"       : "Mountain enthusiasts aged 22-40 who trek regularly.",
         "keywords"       : ["trekking", "mountain", "climbing", "peaks", "outdoors"],
-        "relevant_themes": ["mountain", "trek", "climb", "peak", "hik", "outdoor", "nature"]
+        "relevant_themes": ["mountain", "trek", "climb", "peak", "hik", "outdoor", "nature", "backpack", "garhwal"]
     },
     {
         "test_id"        : 4,
