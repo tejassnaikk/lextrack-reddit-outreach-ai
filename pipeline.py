@@ -6,17 +6,18 @@ from kaggle_data import load_reddit_dataset, build_subreddit_profiles, keyword_f
 from ranker import build_product_text, rank_subreddits
 from output_plan import build_output
 
-def run():
+def run(product=None):
     print("✅ Starting LexTrack AI (Kaggle-only) pipeline...")
 
-    # 1) Define your product (THIS is where you choose the dating app)
-    product = {
-        "name": "TrailMatch",
-        "description": "A niche dating app for hikers to find romantic partners who love outdoor adventures.",
-        "niche": "hiking",
-        "audience": "Adults 20–35 who hike regularly and want a partner with the same lifestyle.",
-        "keywords": ["hiking", "outdoors", "dating", "relationships"]
-    }
+    # 1) Use passed-in product or fall back to default
+    if product is None:
+        product = {
+            "name": "TrailMatch",
+            "description": "A niche dating app for hikers to find romantic partners who love outdoor adventures.",
+            "niche": "hiking",
+            "audience": "Adults 20–35 who hike regularly and want a partner with the same lifestyle.",
+            "keywords": ["hiking", "outdoors", "dating", "relationships"]
+        }
     print(f"✅ Product: {product['name']}")
 
     # 2) Check dataset
@@ -58,7 +59,7 @@ def run():
         product["audience"],
         product["keywords"]
     )
-    ranked = rank_subreddits(product_text, profiles, candidates, top_n=8)
+    ranked = rank_subreddits(product_text, profiles, candidates, top_n=8, keywords=product["keywords"])
 
     print("✅ Top subreddits:")
     for r in ranked:
@@ -75,6 +76,7 @@ def run():
 
     print(f"✅ Saved JSON plan to: {out_path}")
     print("🎉 Done!")
+    return output
 
 if __name__ == "__main__":
     try:

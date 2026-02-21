@@ -19,9 +19,9 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "rank": 2,
@@ -39,9 +39,9 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "rank": 3,
@@ -59,9 +59,9 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "rank": 4,
@@ -79,17 +79,17 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "rank": 5,
       "name": "r/u_thelotstore",
       "score": 0.5341,
       "matched_keywords": [
-        "hiking",
-        "outdoors"
+        "outdoors",
+        "hiking"
       ],
       "why": [
         "Keywords found in subreddit posts: hiking, outdoors",
@@ -100,9 +100,9 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
-      "confidence": "low"
+      "confidence": "medium"
     },
     {
       "rank": 6,
@@ -120,7 +120,7 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
       "confidence": "low"
     },
@@ -140,7 +140,7 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
       "confidence": "low"
     },
@@ -160,7 +160,7 @@
         "Kaggle dataset does not contain subreddit rules \u2014 verify on Reddit before posting",
         "Avoid spam: start with question or discussion posts first"
       ],
-      "best_post_time": "Weekday evenings",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
       "confidence": "low"
     }
