@@ -2,7 +2,9 @@
 
 🚀 HackVerse 2026 | Lextrack AI Reddit Outreach 
 
-Company Track: Lextrack AI. Team Name: [Your Team Name] Team Members: [Names]
+Company Track: Lextrack AI. Team Name: 
+
+[Your Team Name] Team Members: [Names]
 
 1️⃣ Problem Statement
 
