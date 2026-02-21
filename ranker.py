@@ -20,7 +20,10 @@ def rank_subreddits(product_text, profiles, candidates, top_n=8):
     product_vec = MODEL.encode([product_text])
     ranked = []
 
-    for sub in candidates:
+    # Fallback: if not enough candidates, expand to ALL profiles so we always return top_n
+    search_pool = candidates if len(candidates) >= top_n else list(profiles.keys())
+
+    for sub in search_pool:
         sub_text = profiles[sub]["text"]
         sub_vec = MODEL.encode([sub_text])
 
