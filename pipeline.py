@@ -36,10 +36,10 @@ def run(product=None):
 
     # 4) Build subreddit profiles
     print("⏳ Building subreddit profiles from Kaggle history...")
-    profiles = build_subreddit_profiles(df, min_posts=30)
+    profiles = build_subreddit_profiles(df, min_posts=5)
     print(f"✅ Subreddit profiles created: {len(profiles)}")
     if len(profiles) == 0:
-        raise ValueError("No subreddit profiles created. Try lowering min_posts to 10.")
+        raise ValueError("No subreddit profiles created. Check that the dataset has at least 5 posts per subreddit.")
 
     # 5) Candidate shortlist
     print("⏳ Shortlisting candidates using keywords...")

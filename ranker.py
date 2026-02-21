@@ -22,12 +22,16 @@ def rank_subreddits(product_text, profiles, candidates, top_n=8, keywords=None):
     ranked = []
     keywords_lower = [k.lower().strip() for k in (keywords or [])]
 
-    # Fallback: if not enough candidates, expand to ALL profiles so we always return top_n
-    search_pool = candidates if len(candidates) >= top_n else list(profiles.keys())
+    # Fallback: only expand to all profiles if NO candidates at all were found
+    search_pool = candidates if candidates else list(profiles.keys())
 
-    for sub in search_pool:
-        sub_text = profiles[sub]["text"]
-        sub_vec = MODEL.encode([sub_text])
+    # Batch encode all subreddit texts at once — much faster than one-by-one
+    sub_texts = [profiles[sub]["text"] for sub in search_pool]
+    sub_vecs  = MODEL.encode(sub_texts, batch_size=32, show_progress_bar=False)
+
+    for i, sub in enumerate(search_pool):
+        sub_text   = profiles[sub]["text"]
+        sub_vec    = sub_vecs[i].reshape(1, -1)
 
         similarity = float(cosine_similarity(product_vec, sub_vec)[0][0])
         activity_bonus = min(profiles[sub]["post_count"] / 50000, 0.10)

@@ -28,8 +28,7 @@ def generate_posts(app_name, niche, audience, subreddit_name="general"):
     return [
         {
             "post_type": "question_post",
-            # subreddit_name in title guarantees uniqueness across all 8 subreddits
-            "title": f"r/{subreddit_name}: How do you meet others who are genuinely passionate about {niche}?",
+            "title": f"How do you meet others who are genuinely passionate about {niche}?",
             "body": (
                 f"Been thinking about this a lot lately.\n\n"
                 f"I've met great friends through {niche}, but romantic connections feel harder. "
@@ -42,7 +41,7 @@ def generate_posts(app_name, niche, audience, subreddit_name="general"):
         },
         {
             "post_type": "discussion_post",
-            "title": f"r/{subreddit_name}: Does a shared passion for {niche} actually lead to better relationships?",
+            "title": f"Does a shared passion for {niche} actually lead to better relationships?",
             "body": (
                 f"Had an interesting conversation with a friend about this recently.\n\n"
                 f"She matched with someone on a general app who claimed to love {niche}. "
@@ -56,7 +55,7 @@ def generate_posts(app_name, niche, audience, subreddit_name="general"):
         },
         {
             "post_type": "resource_share",
-            "title": f"r/{subreddit_name}: Things that actually helped me connect with people through {niche}",
+            "title": f"Things that actually helped me connect with people through {niche}",
             "body": (
                 f"After a few years being part of {niche} communities, here's what I've noticed:\n\n"
                 f"1) Recurring group activities beat one-off events — you need the 2nd and 3rd interaction\n"

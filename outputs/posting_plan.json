@@ -4,18 +4,21 @@
   "recommended_subreddits": [
     {
       "rank": 1,
-      "name": "r/desitravellers",
-      "score": 0.3624,
-      "matched_keywords": [],
+      "name": "r/tasmaniatravel",
+      "score": 0.3557,
+      "matched_keywords": [
+        "hiking"
+      ],
       "why": [
-        "Semantic similarity score: 0.3614 (meaning-based match via Sentence Transformers)",
-        "Community activity: 49 posts in dataset"
+        "Keyword matches found: hiking",
+        "Semantic similarity score: 0.3556 (meaning-based match via Sentence Transformers)",
+        "Community activity: 8 posts in dataset"
       ],
       "rule_notes": [
-        "Community has 90% avg upvote ratio \u2014 moderately selective, keep posts genuine",
-        "Dataset shows 47% text post ratio \u2014 community accepts both text and media posts",
-        "Low comment volume \u2014 avg 4 comments per post, community upvotes more than it comments",
-        "Avg score is 37 \u2014 niche community, even modest posts can get good relative engagement"
+        "Community has 84% avg upvote ratio \u2014 critical audience, avoid anything that feels promotional",
+        "Dataset shows 75% of top posts are text posts \u2014 community prefers written discussions over links",
+        "Low comment volume \u2014 avg 6 comments per post, community upvotes more than it comments",
+        "Avg score is 10 \u2014 niche community, even modest posts can get good relative engagement"
       ],
       "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
@@ -23,25 +26,6 @@
     },
     {
       "rank": 2,
-      "name": "r/earthporn",
-      "score": 0.3053,
-      "matched_keywords": [],
-      "why": [
-        "Semantic similarity score: 0.3045 (meaning-based match via Sentence Transformers)",
-        "Community activity: 42 posts in dataset"
-      ],
-      "rule_notes": [
-        "Community has 99% avg upvote ratio \u2014 very accepting audience, posts rarely get downvoted",
-        "Dataset shows only 0% text posts \u2014 community is image/link driven, pair posts with a strong visual if possible",
-        "High discussion community \u2014 avg 66 comments per post, ask open-ended questions to drive replies",
-        "High scoring community \u2014 avg score 4156, quality bar is high so make the post genuinely valuable"
-      ],
-      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
-      "posting_cadence": "1 post/week (start slow)",
-      "confidence": "low"
-    },
-    {
-      "rank": 3,
       "name": "r/nationalparks",
       "score": 0.299,
       "matched_keywords": [
@@ -63,19 +47,46 @@
       "confidence": "low"
     },
     {
-      "rank": 4,
-      "name": "r/backpacking",
-      "score": 0.2759,
-      "matched_keywords": [],
+      "rank": 3,
+      "name": "r/hiking",
+      "score": 0.2962,
+      "matched_keywords": [
+        "hiking"
+      ],
       "why": [
-        "Semantic similarity score: 0.2753 (meaning-based match via Sentence Transformers)",
-        "Community activity: 30 posts in dataset"
+        "Keyword matches found: hiking",
+        "Subreddit name directly contains: hiking",
+        "Semantic similarity score: 0.2959 (meaning-based match via Sentence Transformers)",
+        "Community activity: 14 posts in dataset"
       ],
       "rule_notes": [
-        "Community has 70% avg upvote ratio \u2014 critical audience, avoid anything that feels promotional",
-        "Dataset shows 67% of top posts are text posts \u2014 community prefers written discussions over links",
-        "Low comment volume \u2014 avg 13 comments per post, community upvotes more than it comments",
-        "Moderate scoring community \u2014 avg score 304, solid posts with real insight perform well"
+        "Community has 98% avg upvote ratio \u2014 very accepting audience, posts rarely get downvoted",
+        "Dataset shows only 7% text posts \u2014 community is image/link driven, pair posts with a strong visual if possible",
+        "Low comment volume \u2014 avg 8 comments per post, community upvotes more than it comments",
+        "Moderate scoring community \u2014 avg score 401, solid posts with real insight perform well"
+      ],
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
+      "posting_cadence": "1 post/week (start slow)",
+      "confidence": "low"
+    },
+    {
+      "rank": 4,
+      "name": "r/u_thelotstore",
+      "score": 0.2476,
+      "matched_keywords": [
+        "outdoors",
+        "hiking"
+      ],
+      "why": [
+        "Keyword matches found: outdoors, hiking",
+        "Semantic similarity score: 0.2474 (meaning-based match via Sentence Transformers)",
+        "Community activity: 10 posts in dataset"
+      ],
+      "rule_notes": [
+        "Community has 100% avg upvote ratio \u2014 very accepting audience, posts rarely get downvoted",
+        "Dataset shows only 0% text posts \u2014 community is image/link driven, pair posts with a strong visual if possible",
+        "Low comment volume \u2014 avg 0 comments per post, community upvotes more than it comments",
+        "Avg score is 1 \u2014 niche community, even modest posts can get good relative engagement"
       ],
       "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
@@ -83,18 +94,21 @@
     },
     {
       "rank": 5,
-      "name": "r/mussoorieandlandour",
-      "score": 0.2297,
-      "matched_keywords": [],
+      "name": "r/dobaniye",
+      "score": 0.2436,
+      "matched_keywords": [
+        "dating"
+      ],
       "why": [
-        "Semantic similarity score: 0.2291 (meaning-based match via Sentence Transformers)",
-        "Community activity: 31 posts in dataset"
+        "Keyword matches found: dating",
+        "Semantic similarity score: 0.2435 (meaning-based match via Sentence Transformers)",
+        "Community activity: 6 posts in dataset"
       ],
       "rule_notes": [
-        "Community has 91% avg upvote ratio \u2014 moderately selective, keep posts genuine",
-        "Dataset shows 68% of top posts are text posts \u2014 community prefers written discussions over links",
-        "Low comment volume \u2014 avg 7 comments per post, community upvotes more than it comments",
-        "Avg score is 7 \u2014 niche community, even modest posts can get good relative engagement"
+        "Community has 90% avg upvote ratio \u2014 moderately selective, keep posts genuine",
+        "Dataset shows only 0% text posts \u2014 community is image/link driven, pair posts with a strong visual if possible",
+        "Moderate discussion \u2014 avg 15 comments per post, expect a few replies if post resonates",
+        "Avg score is 49 \u2014 niche community, even modest posts can get good relative engagement"
       ],
       "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
@@ -102,18 +116,21 @@
     },
     {
       "rank": 6,
-      "name": "r/nainital",
-      "score": 0.2008,
-      "matched_keywords": [],
+      "name": "r/nationalpark",
+      "score": 0.1848,
+      "matched_keywords": [
+        "hiking"
+      ],
       "why": [
-        "Semantic similarity score: 0.1998 (meaning-based match via Sentence Transformers)",
-        "Community activity: 47 posts in dataset"
+        "Keyword matches found: hiking",
+        "Semantic similarity score: 0.1831 (meaning-based match via Sentence Transformers)",
+        "Community activity: 88 posts in dataset"
       ],
       "rule_notes": [
-        "Community has 95% avg upvote ratio \u2014 very accepting audience, posts rarely get downvoted",
-        "Dataset shows 28% text post ratio \u2014 community accepts both text and media posts",
-        "Low comment volume \u2014 avg 7 comments per post, community upvotes more than it comments",
-        "Avg score is 42 \u2014 niche community, even modest posts can get good relative engagement"
+        "Community has 99% avg upvote ratio \u2014 very accepting audience, posts rarely get downvoted",
+        "Dataset shows only 7% text posts \u2014 community is image/link driven, pair posts with a strong visual if possible",
+        "Moderate discussion \u2014 avg 32 comments per post, expect a few replies if post resonates",
+        "High scoring community \u2014 avg score 926, quality bar is high so make the post genuinely valuable"
       ],
       "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
@@ -121,37 +138,44 @@
     },
     {
       "rank": 7,
-      "name": "r/solotravel_india",
-      "score": 0.1998,
-      "matched_keywords": [],
+      "name": "r/campingandhiking",
+      "score": 0.1681,
+      "matched_keywords": [
+        "hiking"
+      ],
       "why": [
-        "Semantic similarity score: 0.1938 (meaning-based match via Sentence Transformers)",
-        "Community activity: 300 posts in dataset"
+        "Keyword matches found: hiking",
+        "Subreddit name directly contains: hiking",
+        "Semantic similarity score: 0.1679 (meaning-based match via Sentence Transformers)",
+        "Community activity: 10 posts in dataset"
       ],
       "rule_notes": [
-        "Community has 97% avg upvote ratio \u2014 very accepting audience, posts rarely get downvoted",
-        "Dataset shows 72% of top posts are text posts \u2014 community prefers written discussions over links",
-        "Low comment volume \u2014 avg 8 comments per post, community upvotes more than it comments",
-        "Avg score is 54 \u2014 niche community, even modest posts can get good relative engagement"
+        "Community has 74% avg upvote ratio \u2014 critical audience, avoid anything that feels promotional",
+        "Dataset shows 60% of top posts are text posts \u2014 community prefers written discussions over links",
+        "Moderate discussion \u2014 avg 16 comments per post, expect a few replies if post resonates",
+        "Moderate scoring community \u2014 avg score 136, solid posts with real insight perform well"
       ],
-      "best_post_time": "Tue or Thu, 6\u20138 PM local time",
+      "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
       "confidence": "low"
     },
     {
       "rank": 8,
-      "name": "r/india_tourism",
-      "score": 0.1953,
-      "matched_keywords": [],
+      "name": "r/iitr",
+      "score": 0.1411,
+      "matched_keywords": [
+        "dating"
+      ],
       "why": [
-        "Semantic similarity score: 0.1938 (meaning-based match via Sentence Transformers)",
-        "Community activity: 74 posts in dataset"
+        "Keyword matches found: dating",
+        "Semantic similarity score: 0.1408 (meaning-based match via Sentence Transformers)",
+        "Community activity: 16 posts in dataset"
       ],
       "rule_notes": [
-        "Community has 94% avg upvote ratio \u2014 moderately selective, keep posts genuine",
-        "Dataset shows 59% text post ratio \u2014 community accepts both text and media posts",
-        "Low comment volume \u2014 avg 12 comments per post, community upvotes more than it comments",
-        "Avg score is 94 \u2014 niche community, even modest posts can get good relative engagement"
+        "Community has 83% avg upvote ratio \u2014 critical audience, avoid anything that feels promotional",
+        "Dataset shows 81% of top posts are text posts \u2014 community prefers written discussions over links",
+        "Low comment volume \u2014 avg 6 comments per post, community upvotes more than it comments",
+        "Avg score is 11 \u2014 niche community, even modest posts can get good relative engagement"
       ],
       "best_post_time": "Tuesday or Saturday, 6\u20138 PM local time",
       "posting_cadence": "1 post/week (start slow)",
@@ -160,148 +184,148 @@
   ],
   "post_drafts": [
     {
-      "subreddit": "r/desitravellers",
+      "subreddit": "r/tasmaniatravel",
       "post_type": "question_post",
-      "title": "r/desitravellers: How do you meet others who are genuinely passionate about hiking?",
-      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves mountain destinations \u2014 not just as a casual hobby.\n\nFor Indian travellers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "title": "How do you meet others who are genuinely passionate about hiking?",
+      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
     },
     {
-      "subreddit": "r/desitravellers",
+      "subreddit": "r/tasmaniatravel",
       "post_type": "discussion_post",
-      "title": "r/desitravellers: Does a shared passion for hiking actually lead to better relationships?",
-      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from Indian travellers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does mountain destinations bring people together romantically, or complicate things?"
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
+      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from outdoor adventure lovers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does hiking and nature experiences bring people together romantically, or complicate things?"
     },
     {
-      "subreddit": "r/desitravellers",
+      "subreddit": "r/tasmaniatravel",
       "post_type": "resource_share",
-      "title": "r/desitravellers: Things that actually helped me connect with people through hiking",
-      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Mountain destinations naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for Indian travellers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
-    },
-    {
-      "subreddit": "r/earthporn",
-      "post_type": "question_post",
-      "title": "r/earthporn: How do you meet others who are genuinely passionate about hiking?",
-      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves capturing landscapes and trails \u2014 not just as a casual hobby.\n\nFor nature photographers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
-    },
-    {
-      "subreddit": "r/earthporn",
-      "post_type": "discussion_post",
-      "title": "r/earthporn: Does a shared passion for hiking actually lead to better relationships?",
-      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from nature photographers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does capturing landscapes and trails bring people together romantically, or complicate things?"
-    },
-    {
-      "subreddit": "r/earthporn",
-      "post_type": "resource_share",
-      "title": "r/earthporn: Things that actually helped me connect with people through hiking",
-      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Capturing landscapes and trails naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for nature photographers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
+      "title": "Things that actually helped me connect with people through hiking",
+      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Hiking and nature experiences naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for outdoor adventure lovers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
     },
     {
       "subreddit": "r/nationalparks",
       "post_type": "question_post",
-      "title": "r/nationalparks: How do you meet others who are genuinely passionate about hiking?",
+      "title": "How do you meet others who are genuinely passionate about hiking?",
       "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking trails and scenic views \u2014 not just as a casual hobby.\n\nFor national park enthusiasts here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
     },
     {
       "subreddit": "r/nationalparks",
       "post_type": "discussion_post",
-      "title": "r/nationalparks: Does a shared passion for hiking actually lead to better relationships?",
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
       "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from national park enthusiasts connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does hiking trails and scenic views bring people together romantically, or complicate things?"
     },
     {
       "subreddit": "r/nationalparks",
       "post_type": "resource_share",
-      "title": "r/nationalparks: Things that actually helped me connect with people through hiking",
+      "title": "Things that actually helped me connect with people through hiking",
       "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Hiking trails and scenic views naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for national park enthusiasts here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
     },
     {
-      "subreddit": "r/backpacking",
+      "subreddit": "r/hiking",
       "post_type": "question_post",
-      "title": "r/backpacking: How do you meet others who are genuinely passionate about hiking?",
-      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves long-distance trails and travel \u2014 not just as a casual hobby.\n\nFor backpackers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "title": "How do you meet others who are genuinely passionate about hiking?",
+      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves trail reports and recommendations \u2014 not just as a casual hobby.\n\nFor dedicated hikers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
     },
     {
-      "subreddit": "r/backpacking",
+      "subreddit": "r/hiking",
       "post_type": "discussion_post",
-      "title": "r/backpacking: Does a shared passion for hiking actually lead to better relationships?",
-      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from backpackers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does long-distance trails and travel bring people together romantically, or complicate things?"
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
+      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from dedicated hikers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does trail reports and recommendations bring people together romantically, or complicate things?"
     },
     {
-      "subreddit": "r/backpacking",
+      "subreddit": "r/hiking",
       "post_type": "resource_share",
-      "title": "r/backpacking: Things that actually helped me connect with people through hiking",
-      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Long-distance trails and travel naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for backpackers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
+      "title": "Things that actually helped me connect with people through hiking",
+      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Trail reports and recommendations naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for dedicated hikers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
     },
     {
-      "subreddit": "r/mussoorieandlandour",
+      "subreddit": "r/u_thelotstore",
       "post_type": "question_post",
-      "title": "r/mussoorieandlandour: How do you meet others who are genuinely passionate about hiking?",
+      "title": "How do you meet others who are genuinely passionate about hiking?",
       "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
     },
     {
-      "subreddit": "r/mussoorieandlandour",
+      "subreddit": "r/u_thelotstore",
       "post_type": "discussion_post",
-      "title": "r/mussoorieandlandour: Does a shared passion for hiking actually lead to better relationships?",
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
       "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from outdoor adventure lovers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does hiking and nature experiences bring people together romantically, or complicate things?"
     },
     {
-      "subreddit": "r/mussoorieandlandour",
+      "subreddit": "r/u_thelotstore",
       "post_type": "resource_share",
-      "title": "r/mussoorieandlandour: Things that actually helped me connect with people through hiking",
+      "title": "Things that actually helped me connect with people through hiking",
       "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Hiking and nature experiences naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for outdoor adventure lovers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
     },
     {
-      "subreddit": "r/nainital",
+      "subreddit": "r/dobaniye",
       "post_type": "question_post",
-      "title": "r/nainital: How do you meet others who are genuinely passionate about hiking?",
+      "title": "How do you meet others who are genuinely passionate about hiking?",
       "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
     },
     {
-      "subreddit": "r/nainital",
+      "subreddit": "r/dobaniye",
       "post_type": "discussion_post",
-      "title": "r/nainital: Does a shared passion for hiking actually lead to better relationships?",
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
       "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from outdoor adventure lovers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does hiking and nature experiences bring people together romantically, or complicate things?"
     },
     {
-      "subreddit": "r/nainital",
+      "subreddit": "r/dobaniye",
       "post_type": "resource_share",
-      "title": "r/nainital: Things that actually helped me connect with people through hiking",
+      "title": "Things that actually helped me connect with people through hiking",
       "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Hiking and nature experiences naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for outdoor adventure lovers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
     },
     {
-      "subreddit": "r/solotravel_india",
+      "subreddit": "r/nationalpark",
       "post_type": "question_post",
-      "title": "r/solotravel_india: How do you meet others who are genuinely passionate about hiking?",
-      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves planning mountain trips \u2014 not just as a casual hobby.\n\nFor solo travellers in India here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "title": "How do you meet others who are genuinely passionate about hiking?",
+      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves wildlife and trail experiences \u2014 not just as a casual hobby.\n\nFor national park visitors here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
     },
     {
-      "subreddit": "r/solotravel_india",
+      "subreddit": "r/nationalpark",
       "post_type": "discussion_post",
-      "title": "r/solotravel_india: Does a shared passion for hiking actually lead to better relationships?",
-      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from solo travellers in India connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does planning mountain trips bring people together romantically, or complicate things?"
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
+      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from national park visitors connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does wildlife and trail experiences bring people together romantically, or complicate things?"
     },
     {
-      "subreddit": "r/solotravel_india",
+      "subreddit": "r/nationalpark",
       "post_type": "resource_share",
-      "title": "r/solotravel_india: Things that actually helped me connect with people through hiking",
-      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Planning mountain trips naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for solo travellers in India here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
+      "title": "Things that actually helped me connect with people through hiking",
+      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Wildlife and trail experiences naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for national park visitors here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
     },
     {
-      "subreddit": "r/india_tourism",
+      "subreddit": "r/campingandhiking",
       "post_type": "question_post",
-      "title": "r/india_tourism: How do you meet others who are genuinely passionate about hiking?",
-      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hill stations and adventures \u2014 not just as a casual hobby.\n\nFor tourists exploring India here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "title": "How do you meet others who are genuinely passionate about hiking?",
+      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves overnight trail trips \u2014 not just as a casual hobby.\n\nFor campers and hikers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
     },
     {
-      "subreddit": "r/india_tourism",
+      "subreddit": "r/campingandhiking",
       "post_type": "discussion_post",
-      "title": "r/india_tourism: Does a shared passion for hiking actually lead to better relationships?",
-      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from tourists exploring India connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does hill stations and adventures bring people together romantically, or complicate things?"
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
+      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from campers and hikers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does overnight trail trips bring people together romantically, or complicate things?"
     },
     {
-      "subreddit": "r/india_tourism",
+      "subreddit": "r/campingandhiking",
       "post_type": "resource_share",
-      "title": "r/india_tourism: Things that actually helped me connect with people through hiking",
-      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Hill stations and adventures naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for tourists exploring India here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
+      "title": "Things that actually helped me connect with people through hiking",
+      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Overnight trail trips naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for campers and hikers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
+    },
+    {
+      "subreddit": "r/iitr",
+      "post_type": "question_post",
+      "title": "How do you meet others who are genuinely passionate about hiking?",
+      "body": "Been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+    },
+    {
+      "subreddit": "r/iitr",
+      "post_type": "discussion_post",
+      "title": "Does a shared passion for hiking actually lead to better relationships?",
+      "body": "Had an interesting conversation with a friend about this recently.\n\nShe matched with someone on a general app who claimed to love hiking. Turns out his version and hers were completely different levels. That mismatch matters more than people think.\n\nWhen two people from outdoor adventure lovers connect, the baseline is already shared \u2014 you skip that 'do they actually get this part of my life' phase.\n\nBut there's a downside too: smaller pool, awkward if things don't work out.\n\nWhat's your experience \u2014 does hiking and nature experiences bring people together romantically, or complicate things?"
+    },
+    {
+      "subreddit": "r/iitr",
+      "post_type": "resource_share",
+      "title": "Things that actually helped me connect with people through hiking",
+      "body": "After a few years being part of hiking communities, here's what I've noticed:\n\n1) Recurring group activities beat one-off events \u2014 you need the 2nd and 3rd interaction\n2) Hiking and nature experiences naturally filters for compatible lifestyle and energy\n3) Don't force it \u2014 the best connections happen when you're focused on the activity first\n4) Online communities like this one are underrated for finding people nearby\n\nWould love to hear what's worked for outdoor adventure lovers here.\n\n(I'm also working on TrailMatch, a niche app built around this idea \u2014 but I'm here mainly to learn from real experiences.)"
     }
   ]
 }
