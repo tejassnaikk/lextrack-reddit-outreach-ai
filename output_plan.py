@@ -29,7 +29,7 @@ def build_output(product, ranked_subs):
             "confidence": confidence
         })
 
-        drafts = generate_posts(product["name"], product["niche"], product["audience"])
+        drafts = generate_posts(product["name"], product["niche"], product["audience"], sub["name"])  # pass subreddit name for unique posts
         for d in drafts:
             result["post_drafts"].append({
                 "subreddit": f"r/{sub['name']}",

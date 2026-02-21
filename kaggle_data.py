@@ -27,7 +27,7 @@ def load_reddit_dataset(path="data/reddit_dataset.csv"):
     df["subreddit"] = df[sub_col].astype(str).str.lower().str.strip()
 
     # Combine all available text columns into one text field
-    df["text"] = df[available_text_cols].astype(str).agg(" ".join, axis=1)
+    df["text"] = df[available_text_cols].fillna("").astype(str).agg(" ".join, axis=1)
     df["text"] = df["text"].astype(str).str.replace(r"\s+", " ", regex=True).str.strip()
 
     # Basic cleanup
@@ -37,7 +37,7 @@ def load_reddit_dataset(path="data/reddit_dataset.csv"):
     return df
 
 
-def build_subreddit_profiles(df, min_posts=30, max_posts_per_sub=200):
+def build_subreddit_profiles(df, min_posts=5, max_posts_per_sub=200):  # lowered from 30 → more subreddits qualify
     """
     Build a profile for each subreddit based on historical text in Kaggle dataset.
     Profile includes:
@@ -72,7 +72,10 @@ def keyword_filter_subreddits(profiles, keywords, max_subs=300):
 
     for sub, info in profiles.items():
         t = info["text"].lower()
-        hits = sum(1 for k in keywords if k in t)
+        text_hits = sum(1 for k in keywords if k in t)
+        # Also check subreddit NAME — never miss r/hiking, r/outdoors etc.
+        name_hits = sum(1 for k in keywords if k in sub.lower()) * 3
+        hits = text_hits + name_hits
         if hits > 0:
             scored.append((sub, hits, info["post_count"]))
 

@@ -76,9 +76,12 @@ def run():
     print(f"✅ Saved JSON plan to: {out_path}")
     print("🎉 Done!")
 
+    return output
+
+
 if __name__ == "__main__":
     try:
-        run()
+        _=run()
     except Exception as e:
         print("\n❌ Pipeline failed:")
         print(str(e))

@@ -12,15 +12,20 @@ def build_product_text(description, niche, audience, keywords):
     return f"{description}. Niche: {niche}. Audience: {audience}. Keywords: {keywords_text}"
 
 
-def rank_subreddits(product_text, profiles, candidates, top_n=8):
+def rank_subreddits(product_text, profiles, candidates, top_n=8, keywords=None):
     """
     Compare product_text vs each subreddit profile using semantic similarity.
     Add a small activity bonus so more active subs rank slightly higher.
+    keywords param added so matched keywords appear in the why field.
     """
     product_vec = MODEL.encode([product_text])
     ranked = []
+    keywords_lower = [k.lower().strip() for k in (keywords or [])]
 
-    for sub in candidates:
+    # Fallback: if not enough candidates, expand to ALL profiles so we always return top_n
+    search_pool = candidates if len(candidates) >= top_n else list(profiles.keys())
+
+    for sub in search_pool:
         sub_text = profiles[sub]["text"]
         sub_vec = MODEL.encode([sub_text])
 
@@ -29,14 +34,28 @@ def rank_subreddits(product_text, profiles, candidates, top_n=8):
 
         score = min(similarity + activity_bonus, 1.0)
 
+        # Find which keywords actually matched in this subreddit text or name
+        sub_text_lower = sub_text.lower()
+        sub_name_lower = sub.lower()
+        matched_in_text = [k for k in keywords_lower if k in sub_text_lower]
+        matched_in_name = [k for k in keywords_lower if k in sub_name_lower]
+        all_matched = list(set(matched_in_name + matched_in_text))
+
+        # Build specific why reasons
+        why = []
+        if all_matched:
+            why.append(f"Keyword matches found: {', '.join(all_matched)}")
+        if matched_in_name:
+            why.append(f"Subreddit name directly contains: {', '.join(matched_in_name)}")
+        why.append(f"Semantic similarity score: {round(similarity, 4)} (meaning-based match via Sentence Transformers)")
+        why.append(f"Community activity: {profiles[sub]['post_count']} posts in dataset")
+
         ranked.append({
             "name": sub,
             "score": round(score, 4),
             "post_count": profiles[sub]["post_count"],
-            "why": [
-                "High semantic similarity between product and subreddit discussions (Kaggle dataset)",
-                f"Activity signal from dataset: {profiles[sub]['post_count']} posts/comments"
-            ],
+            "matched_keywords": all_matched,      # ← explicit field so output_plan can use it
+            "why": why,
             "rule_notes": [
                 "Kaggle dataset does not contain subreddit rules—check rules before real posting",
                 "Avoid spam: prefer question/discussion/resource posts first"
