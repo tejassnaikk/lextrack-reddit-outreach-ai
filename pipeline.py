@@ -18,7 +18,7 @@ def run_product(product, dataset_path="data/reddit_dataset.csv", top_n=8):
         raise FileNotFoundError(f"Dataset not found at {dataset_path}")
 
     df = load_reddit_dataset(dataset_path)
-    profiles = build_subreddit_profiles(df, min_posts=30)
+    profiles = build_subreddit_profiles(df, min_posts=5)  # lowered from 30 → more subreddits qualify
 
     candidates = keyword_filter_subreddits(profiles, product["keywords"], max_subs=300)
     if len(candidates) == 0:
@@ -28,7 +28,7 @@ def run_product(product, dataset_path="data/reddit_dataset.csv", top_n=8):
     product_text = build_product_text(
         product["description"], product["niche"], product["audience"], product["keywords"]
     )
-    ranked = rank_subreddits(product_text, profiles, candidates, top_n=top_n)
+    ranked = rank_subreddits(product_text, profiles, candidates, top_n=top_n, keywords=product["keywords"])  # pass keywords so why field shows matched terms
 
     output = build_output(product, ranked)
 

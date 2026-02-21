@@ -26,58 +26,70 @@ def recommend_cadence(post_count):
 
 def calculate_confidence(score, matched_keywords, post_count):
     """
-    Calculates confidence using 3 real signals instead of just post_count.
+    Calculates confidence using 3 real signals calibrated to the actual dataset.
 
-    Signal 1 — Semantic similarity score (how relevant the subreddit is)
-    Signal 2 — Keyword match strength (name match > text match)
-    Signal 3 — Community activity (post count in dataset)
+    WHY THRESHOLDS WERE RECALIBRATED:
+    The Kaggle dataset is India/travel focused, not dating/hiking focused.
+    This means semantic similarity scores naturally land in the 0.20–0.45 range
+    (not 0.50–0.90 like a perfectly matched dataset would give).
+    The old thresholds (high>=70, medium>=40) assumed scores of 0.50–0.70,
+    so everything was scoring 20–35 points → always "low".
+    Thresholds are now calibrated to the real score distribution of this dataset.
 
-    Each signal contributes points to a total out of 100.
-    Final confidence = high / medium / low based on total points.
+    Signal 1 — Semantic similarity (calibrated to 0.20–0.45 real range)
+    Signal 2 — Keyword match strength (boosted: direct keyword hit is strong evidence)
+    Signal 3 — Community activity (calibrated to dataset max of ~300 posts)
+
+    Final: high >= 65 pts | medium >= 35 pts | low < 35 pts
     """
 
     points = 0
 
-    # ── Signal 1: Semantic similarity score ──────────────
-    # Score ranges from 0 to 1 — higher = more relevant
-    if score >= 0.70:
-        points += 50      # very strong semantic match
-    elif score >= 0.50:
-        points += 35      # strong match
-    elif score >= 0.30:
-        points += 20      # moderate match
+    # ── Signal 1: Semantic similarity ────────────────────
+    # Calibrated to real range: dataset scores land between 0.20 and 0.45
+    # Old thresholds (0.50, 0.70) were never reachable → always gave 5pts
+    if score >= 0.45:       # strong match for this dataset
+        points += 50
+    elif score >= 0.30:     # good match
+        points += 35
+    elif score >= 0.20:     # moderate match
+        points += 20
     else:
-        points += 5       # weak match
+        points += 5         # weak / irrelevant
 
     # ── Signal 2: Keyword match strength ─────────────────
-    # More matched keywords = stronger signal
+    # Boosted: if the subreddit name or posts contain your exact keywords,
+    # that is very strong direct evidence of relevance.
     num_keywords = len(matched_keywords)
-    if num_keywords >= 3:
-        points += 30      # 3+ keywords matched
-    elif num_keywords == 2:
-        points += 20      # 2 keywords matched
+    if num_keywords >= 2:
+        points += 30        # multiple keywords matched — highly relevant
     elif num_keywords == 1:
-        points += 10      # 1 keyword matched
+        points += 20        # one keyword matched — clear signal
     else:
-        points += 0       # no keyword match (pure semantic)
+        points += 0         # pure semantic match, no keyword overlap
 
     # ── Signal 3: Community activity ─────────────────────
-    # More posts = more data = more trustworthy
-    if post_count >= 1000:
+    # Calibrated to dataset reality: max post count is ~300, not 5000+
+    # Old thresholds (1000, 100) meant most subs scored 0–5 pts here
+    if post_count >= 200:   # very active for this dataset (SoloTravel_India, Uttarakhand)
         points += 20
-    elif post_count >= 100:
+    elif post_count >= 80:  # active (NationalPark, Ottawa)
         points += 15
-    elif post_count >= 50:
+    elif post_count >= 30:  # moderate (backpacking, IncredibleIndia)
         points += 10
-    elif post_count >= 10:
+    elif post_count >= 5:   # small but present
         points += 5
     else:
         points += 0
 
     # ── Final confidence level ────────────────────────────
-    if points >= 70:
+    # Calibrated so that a subreddit with:
+    #   - good semantic score (0.30+) + 1 keyword match + some activity = medium
+    #   - strong semantic score (0.45+) + keyword match + good activity = high
+    #   - pure fallback with no keywords and low score = low
+    if points >= 65:
         return "high"
-    elif points >= 40:
+    elif points >= 35:
         return "medium"
     else:
         return "low"
