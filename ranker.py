@@ -51,15 +51,16 @@ def rank_subreddits(product_text, profiles, candidates, top_n=8, keywords=None):
         why.append(f"Community activity: {profiles[sub]['post_count']} posts in dataset")
 
         ranked.append({
-            "name": sub,
-            "score": round(score, 4),
-            "post_count": profiles[sub]["post_count"],
-            "matched_keywords": all_matched,      # ← explicit field so output_plan can use it
-            "why": why,
-            "rule_notes": [
-                "Kaggle dataset does not contain subreddit rules—check rules before real posting",
-                "Avoid spam: prefer question/discussion/resource posts first"
-            ]
+            "name"            : sub,
+            "score"           : round(score, 4),
+            "post_count"      : profiles[sub]["post_count"],
+            "matched_keywords": all_matched,
+            "why"             : why,
+            # Pass dataset signals through so output_plan can derive rule_notes from real data
+            "avg_upvote_ratio": profiles[sub].get("avg_upvote_ratio", 0.9),
+            "avg_comments"    : profiles[sub].get("avg_comments", 0),
+            "avg_score"       : profiles[sub].get("avg_score", 0),
+            "text_post_ratio" : profiles[sub].get("text_post_ratio", 0.5),
         })
 
     ranked.sort(key=lambda x: x["score"], reverse=True)

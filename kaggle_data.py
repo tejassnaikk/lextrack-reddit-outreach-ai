@@ -55,8 +55,12 @@ def build_subreddit_profiles(df, min_posts=5, max_posts_per_sub=200):  # lowered
         combined_text = " ".join(sample["text"].tolist())
 
         profiles[sub] = {
-            "post_count": int(len(group)),
-            "text": combined_text[:8000],  # keep profile small
+            "post_count"      : int(len(group)),
+            "text"            : combined_text[:8000],
+            "avg_upvote_ratio": round(float(group["upvote_ratio"].mean()), 2) if "upvote_ratio" in group.columns else 0.9,
+            "avg_comments"    : round(float(group["num_comments"].mean()), 1)  if "num_comments" in group.columns else 0,
+            "avg_score"       : round(float(group["score"].mean()), 1)         if "score" in group.columns else 0,
+            "text_post_ratio" : round(float(group["is_self"].mean()), 2)       if "is_self" in group.columns else 0.5,
         }
 
     return profiles

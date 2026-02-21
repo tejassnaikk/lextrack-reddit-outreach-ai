@@ -5,9 +5,9 @@
     {
       "rank": 1,
       "name": "r/desitravellers",
-      "score": 0.3624,
+      "score": 0.3642,
       "why": [
-        "Semantic similarity score: 0.3614 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.3633 (meaning-based match via Sentence Transformers)",
         "Community activity: 49 posts in dataset"
       ],
       "rule_notes": [
@@ -21,9 +21,9 @@
     {
       "rank": 2,
       "name": "r/earthporn",
-      "score": 0.3053,
+      "score": 0.2932,
       "why": [
-        "Semantic similarity score: 0.3045 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.2924 (meaning-based match via Sentence Transformers)",
         "Community activity: 42 posts in dataset"
       ],
       "rule_notes": [
@@ -37,9 +37,9 @@
     {
       "rank": 3,
       "name": "r/nationalparks",
-      "score": 0.299,
+      "score": 0.2875,
       "why": [
-        "Semantic similarity score: 0.2981 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.2866 (meaning-based match via Sentence Transformers)",
         "Community activity: 43 posts in dataset"
       ],
       "rule_notes": [
@@ -53,9 +53,9 @@
     {
       "rank": 4,
       "name": "r/backpacking",
-      "score": 0.2759,
+      "score": 0.2792,
       "why": [
-        "Semantic similarity score: 0.2753 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.2786 (meaning-based match via Sentence Transformers)",
         "Community activity: 30 posts in dataset"
       ],
       "rule_notes": [
@@ -69,9 +69,9 @@
     {
       "rank": 5,
       "name": "r/mussoorieandlandour",
-      "score": 0.2297,
+      "score": 0.2203,
       "why": [
-        "Semantic similarity score: 0.2291 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.2197 (meaning-based match via Sentence Transformers)",
         "Community activity: 31 posts in dataset"
       ],
       "rule_notes": [
@@ -85,9 +85,9 @@
     {
       "rank": 6,
       "name": "r/nainital",
-      "score": 0.2008,
+      "score": 0.1982,
       "why": [
-        "Semantic similarity score: 0.1998 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.1973 (meaning-based match via Sentence Transformers)",
         "Community activity: 47 posts in dataset"
       ],
       "rule_notes": [
@@ -101,9 +101,9 @@
     {
       "rank": 7,
       "name": "r/solotravel_india",
-      "score": 0.1998,
+      "score": 0.1966,
       "why": [
-        "Semantic similarity score: 0.1938 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.1906 (meaning-based match via Sentence Transformers)",
         "Community activity: 300 posts in dataset"
       ],
       "rule_notes": [
@@ -117,9 +117,9 @@
     {
       "rank": 8,
       "name": "r/india_tourism",
-      "score": 0.1953,
+      "score": 0.1921,
       "why": [
-        "Semantic similarity score: 0.1938 (meaning-based match via Sentence Transformers)",
+        "Semantic similarity score: 0.1906 (meaning-based match via Sentence Transformers)",
         "Community activity: 74 posts in dataset"
       ],
       "rule_notes": [
@@ -136,7 +136,7 @@
       "subreddit": "r/desitravellers",
       "post_type": "question_post",
       "title": "For Indian travellers \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves mountain destinations \u2014 not just as a casual hobby.\n\nFor Indian travellers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves mountain destinations \u2014 not just as a casual hobby.\n\nFor Indian travellers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/desitravellers",
@@ -154,7 +154,7 @@
       "subreddit": "r/earthporn",
       "post_type": "question_post",
       "title": "For nature photographers \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves capturing landscapes and trails \u2014 not just as a casual hobby.\n\nFor nature photographers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves capturing landscapes and trails \u2014 not just as a casual hobby.\n\nFor nature photographers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/earthporn",
@@ -172,7 +172,7 @@
       "subreddit": "r/nationalparks",
       "post_type": "question_post",
       "title": "For national park enthusiasts \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking trails and scenic views \u2014 not just as a casual hobby.\n\nFor national park enthusiasts here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking trails and scenic views \u2014 not just as a casual hobby.\n\nFor national park enthusiasts here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/nationalparks",
@@ -190,7 +190,7 @@
       "subreddit": "r/backpacking",
       "post_type": "question_post",
       "title": "For backpackers \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves long-distance trails and travel \u2014 not just as a casual hobby.\n\nFor backpackers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves long-distance trails and travel \u2014 not just as a casual hobby.\n\nFor backpackers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/backpacking",
@@ -208,7 +208,7 @@
       "subreddit": "r/mussoorieandlandour",
       "post_type": "question_post",
       "title": "For outdoor adventure lovers \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/mussoorieandlandour",
@@ -226,7 +226,7 @@
       "subreddit": "r/nainital",
       "post_type": "question_post",
       "title": "For outdoor adventure lovers \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hiking and nature experiences \u2014 not just as a casual hobby.\n\nFor outdoor adventure lovers here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/nainital",
@@ -244,7 +244,7 @@
       "subreddit": "r/solotravel_india",
       "post_type": "question_post",
       "title": "For solo travellers in India \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves planning mountain trips \u2014 not just as a casual hobby.\n\nFor solo travellers in India here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves planning mountain trips \u2014 not just as a casual hobby.\n\nFor solo travellers in India here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/solotravel_india",
@@ -262,7 +262,7 @@
       "subreddit": "r/india_tourism",
       "post_type": "question_post",
       "title": "For tourists exploring India \u2014 how do you meet people who genuinely share a passion for hiking?",
-      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hill stations and adventures \u2014 not just as a casual hobby.\n\nFor tourists exploring India here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly and want a partner with the same lifestyle."
+      "body": "I've been thinking about this a lot lately.\n\nI've met great friends through hiking, but romantic connections feel harder. There's something different about finding someone who truly loves hill stations and adventures \u2014 not just as a casual hobby.\n\nFor tourists exploring India here: have you ever connected romantically through this community or similar spaces? What made it work (or not)?\n\nCurious especially about what works for adults 20\u201335 who hike regularly"
     },
     {
       "subreddit": "r/india_tourism",
